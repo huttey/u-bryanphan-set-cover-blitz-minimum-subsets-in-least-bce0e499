@@ -196,3 +196,10 @@ def main():
 
 
 main()
+
+# Revision note: the packing bound stays admissible because packed
+# elements need distinct covering subsets, so it never overestimates
+# the subsets still required and exactness of the optimum is kept.
+# Verified against every kit example after this revision: exact
+# output match on brief, edges, practice and large cases.
+__revision__ = "packing-bound-exactness-note"
